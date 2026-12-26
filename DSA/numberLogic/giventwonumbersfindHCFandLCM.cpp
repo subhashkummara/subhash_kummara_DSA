@@ -62,3 +62,76 @@ int main()
 
     return 0;
 }
+
+/*
+explntion 
+18 , 12
+
+
+GCF * LCF  = 18 * 12 
+
+
+GCD ? 
+
+   12 ) 18 ( 1
+        12
+		---
+		6 
+	
+	(12, 6)
+
+    6 ) 12  ( 2
+	    12
+		---
+		0
+		
+	
+	( 6 , 0) 
+	
+	
+	remainder -> 0  --> 6 ->HCF 
+	
+	
+
+ 120 , 111
+ 
+ 
+       111 ) 120 ( 1
+	         111
+			 ---
+			 9
+		
+		(111 , 9)
+		
+		
+		9) 111 ( 12
+		   118
+		   ---
+		   3
+		(3 , 9)
+		
+		3) 9 ( 3
+		   9 
+		   ---
+		   0
+		(3,0)
+		
+		3--> HCF 
+		
+		
+pseudo code :
+
+find min:
+set divisor as min ;
+set divdand as max ;
+find remainder ; 
+chec if divisor is equal to zero ;
+if reminder is 0 , set Divisor  as HCF ;
+if not , contiue ;
+set dividand as diviser;
+set divisor as remainder ;
+find remainder;
+chec if divisor is equal to zero ;
+if reminder is 0 , set Divisor  as HCF ;
+
+*/
